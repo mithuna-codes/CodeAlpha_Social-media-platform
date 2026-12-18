@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="composer"><h1>Edit your profile</h1><form method="post">{% csrf_token %}<label>Bio</label><textarea name="bio" maxlength="240">{{ profile_obj.bio }}</textarea><button>Save profile</button></form></section>{% endblock %}
